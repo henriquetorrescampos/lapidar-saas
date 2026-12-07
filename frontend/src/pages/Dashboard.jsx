@@ -424,7 +424,7 @@ export default function Dashboard() {
                         },
                         {
                           label: "Psicologia",
-                          code: "5.00.00.05-5",
+                          code: "5.00.01.22-1",
                         },
                       ].map(({ label, code }) => (
                         <div
